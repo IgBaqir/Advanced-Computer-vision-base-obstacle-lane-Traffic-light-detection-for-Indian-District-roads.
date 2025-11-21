@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg
+*.egg-info/
+*.dist-info/
+build/
+dist/
+
+# Virtual environments and environment files
+.venv/
+.conda/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+# Keep notebooks tracked (do not ignore *.ipynb)
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Data and large artifacts
+data/
+saved_models/
+tensorboard/
+inference_results/
+logs/
+*.log
+
+# Coverage and cache
+.coverage
+htmlcov/
+.cache/
